@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-11-29T07:52:13.346874+00:00",
+  "generated_at": "2026-11-30T08:54:12.740225+00:00",
   "count": 26,
   "items": [
+    {
+      "id": "0a8884baa5f55aa6",
+      "category": "github",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "source": "GitHub",
+      "date": "2026-11-30T08:54:10+00:00",
+      "url": "https://github.com/stablyai/orca",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 146131,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "5f7194fcaceeca80",
+      "category": "github",
+      "title": "nexu-io/opengame",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "source": "GitHub",
+      "date": "2026-11-30T08:54:05+00:00",
+      "url": "https://github.com/nexu-io/opengame",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 3882,
+      "created_at": "2026-11-25T10:35:45+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "8a26ab5be9f0d50c",
       "category": "github",
@@ -64,22 +96,6 @@
       "insight": "",
       "stars": 102,
       "created_at": "2026-06-16T18:04:40+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "0a8884baa5f55aa6",
-      "category": "github",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "source": "GitHub",
-      "date": "2026-11-27T08:57:40+00:00",
-      "url": "https://github.com/stablyai/orca",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 141378,
-      "created_at": "2026-03-17T03:28:57+00:00",
       "date_type": "代码最近推送时间"
     },
     {
@@ -349,19 +365,6 @@
       "source": "Google DeepMind",
       "date": "2026-11-23T16:59:40+00:00",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "10878202550bbbf9",
-      "category": "agent",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "source": "OpenAI",
-      "date": "2026-11-23T08:00:00+00:00",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
       "change": "",
       "innovation": "",
       "practice": "",
