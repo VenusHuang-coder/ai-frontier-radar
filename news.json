@@ -1,7 +1,65 @@
 {
-  "generated_at": "2026-12-04T01:23:17.722723+00:00",
-  "count": 24,
+  "generated_at": "2026-12-05T08:18:51.727991+00:00",
+  "count": 29,
   "items": [
+    {
+      "id": "0a8884baa5f55aa6",
+      "category": "github",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "source": "GitHub",
+      "date": "2026-12-05T08:18:45+00:00",
+      "url": "https://github.com/stablyai/orca",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 157083,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "e032727b5fafe893",
+      "category": "github",
+      "title": "goat-si/goat",
+      "summary": "GOAT: one control surface for Claude Code, Codex, Cursor and more, across your machines. Fork of T3 Code.",
+      "source": "GitHub",
+      "date": "2026-12-05T08:18:42+00:00",
+      "url": "https://github.com/goat-si/goat",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 197,
+      "created_at": "2026-10-10T13:53:40+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "7dd96501f27b5a89",
+      "category": "agent",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "OpenAI",
+      "date": "2026-12-04T16:00:00+00:00",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "4d233fcb8e8623e4",
+      "category": "model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "请访问官方来源查看详细内容。",
+      "source": "Hugging Face",
+      "date": "2026-12-04T15:30:06+00:00",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
     {
       "id": "5ee6f9a3bff2abff",
       "category": "github",
@@ -33,6 +91,32 @@
       "stars": 119238,
       "created_at": "2026-03-02T15:01:51+00:00",
       "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "category": "apps",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "source": "OpenAI",
+      "date": "2026-12-04T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "5eca8860eaebf67e",
+      "category": "model",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "请访问官方来源查看详细内容。",
+      "source": "Hugging Face",
+      "date": "2026-12-04T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/qwen4",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
     },
     {
       "id": "c86dc9c84cf7f490",
@@ -85,22 +169,6 @@
       "innovation": "",
       "practice": "",
       "insight": ""
-    },
-    {
-      "id": "0a8884baa5f55aa6",
-      "category": "github",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "source": "GitHub",
-      "date": "2026-12-02T21:56:15+00:00",
-      "url": "https://github.com/stablyai/orca",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 151498,
-      "created_at": "2026-03-17T03:28:57+00:00",
-      "date_type": "代码最近推送时间"
     },
     {
       "id": "62dd1bc7cf5fa3d5",
