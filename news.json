@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-11T15:38:39.009615+00:00",
-  "count": 29,
+  "generated_at": "2026-12-12T15:00:38.078575+00:00",
+  "count": 28,
   "items": [
+    {
+      "id": "c530ccf1893932c2",
+      "category": "model",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "OpenAI",
+      "date": "2026-12-11T19:00:00+00:00",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
     {
       "id": "db051ec7c72e6349",
       "category": "github",
@@ -55,6 +68,19 @@
       "source": "Hugging Face",
       "date": "2026-12-11T00:00:00+00:00",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "e81222d1930030d5",
+      "category": "model",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "OpenAI",
+      "date": "2026-12-11T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "change": "",
       "innovation": "",
       "practice": "",
@@ -369,48 +395,6 @@
       "stars": 2214,
       "created_at": "2026-11-09T00:50:28+00:00",
       "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "4f74d0be62886077",
-      "category": "apps",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "source": "OpenAI",
-      "date": "2026-12-05T09:00:00+00:00",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "e032727b5fafe893",
-      "category": "github",
-      "title": "goat-si/goat",
-      "summary": "GOAT: one control surface for Claude Code, Codex, Cursor and more, across your machines. Fork of T3 Code.",
-      "source": "GitHub",
-      "date": "2026-12-05T08:18:42+00:00",
-      "url": "https://github.com/goat-si/goat",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 197,
-      "created_at": "2026-10-10T13:53:40+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "7dd96501f27b5a89",
-      "category": "agent",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "source": "OpenAI",
-      "date": "2026-12-04T16:00:00+00:00",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
     }
   ]
 }
