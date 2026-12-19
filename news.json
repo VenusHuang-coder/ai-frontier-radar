@@ -1,7 +1,78 @@
 {
-  "generated_at": "2026-12-18T05:48:09.073332+00:00",
-  "count": 29,
+  "generated_at": "2026-12-19T05:38:54.878733+00:00",
+  "count": 31,
   "items": [
+    {
+      "id": "ec2b8bd43eefd65f",
+      "category": "github",
+      "title": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "source": "GitHub",
+      "date": "2026-12-19T05:38:47+00:00",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 274335,
+      "created_at": "2025-07-22T22:22:28+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "89b00e074d740bc8",
+      "category": "github",
+      "title": "hproxy-com/free-proxy-list",
+      "summary": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+      "source": "GitHub",
+      "date": "2026-12-19T05:37:50+00:00",
+      "url": "https://github.com/hproxy-com/free-proxy-list",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 117,
+      "created_at": "2026-06-16T18:04:40+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "88f5bfc0a828ea1a",
+      "category": "agent",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI",
+      "date": "2026-12-18T11:30:00+00:00",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "88243b2551bd3a7b",
+      "category": "model",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00:00+00:00",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "59a3bc9939b05d6b",
+      "category": "model",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": "OpenAI",
+      "date": "2026-12-18T08:00:00+00:00",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
     {
       "id": "82a7e0e328be561e",
       "category": "github",
@@ -48,6 +119,32 @@
       "insight": ""
     },
     {
+      "id": "d83a856607b58afd",
+      "category": "apps",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "source": "OpenAI",
+      "date": "2026-12-18T00:00:00+00:00",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "69748ed582278ac1",
+      "category": "agent",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "请访问官方来源查看详细内容。",
+      "source": "Hugging Face",
+      "date": "2026-12-18T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
       "id": "26040c66e29ca444",
       "category": "model",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -72,22 +169,6 @@
       "innovation": "",
       "practice": "",
       "insight": ""
-    },
-    {
-      "id": "89b00e074d740bc8",
-      "category": "github",
-      "title": "hproxy-com/free-proxy-list",
-      "summary": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
-      "source": "GitHub",
-      "date": "2026-12-17T06:26:33+00:00",
-      "url": "https://github.com/hproxy-com/free-proxy-list",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 115,
-      "created_at": "2026-06-16T18:04:40+00:00",
-      "date_type": "代码最近推送时间"
     },
     {
       "id": "0a8884baa5f55aa6",
@@ -229,22 +310,6 @@
       "date_type": "代码最近推送时间"
     },
     {
-      "id": "ec2b8bd43eefd65f",
-      "category": "github",
-      "title": "NousResearch/hermes-agent",
-      "summary": "The agent that grows with you",
-      "source": "GitHub",
-      "date": "2026-12-15T19:46:26+00:00",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 272896,
-      "created_at": "2025-07-22T22:22:28+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
       "id": "f32437f6f03eec58",
       "category": "apps",
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -369,48 +434,6 @@
       "stars": 34,
       "created_at": "2026-04-29T23:41:01+00:00",
       "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "c530ccf1893932c2",
-      "category": "model",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "source": "OpenAI",
-      "date": "2026-12-11T19:00:00+00:00",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "db051ec7c72e6349",
-      "category": "github",
-      "title": "jentic/jentic-public-apis",
-      "summary": "Directory of OpenAPI specifications for thousands of public APIs. Every API is machine-readable and scored for AI agents. CC0.",
-      "source": "GitHub",
-      "date": "2026-12-11T15:38:36+00:00",
-      "url": "https://github.com/jentic/jentic-public-apis",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 276,
-      "created_at": "2025-03-31T14:08:23+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "7ca95df875c0ffa1",
-      "category": "apps",
-      "title": "Easing power grid congestion",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "source": "Google DeepMind",
-      "date": "2026-12-11T14:59:34+00:00",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
     }
   ]
 }
