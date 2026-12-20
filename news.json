@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-19T05:38:54.878733+00:00",
-  "count": 31,
+  "generated_at": "2026-12-20T05:31:42.718996+00:00",
+  "count": 32,
   "items": [
+    {
+      "id": "d743533157786d00",
+      "category": "github",
+      "title": "nexu-io/opentv",
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "source": "GitHub",
+      "date": "2026-12-20T05:31:41+00:00",
+      "url": "https://github.com/nexu-io/opentv",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 1649,
+      "created_at": "2026-12-14T16:35:31+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "0a8884baa5f55aa6",
+      "category": "github",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "source": "GitHub",
+      "date": "2026-12-20T05:31:37+00:00",
+      "url": "https://github.com/stablyai/orca",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 197145,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "ec2b8bd43eefd65f",
       "category": "github",
@@ -169,22 +201,6 @@
       "innovation": "",
       "practice": "",
       "insight": ""
-    },
-    {
-      "id": "0a8884baa5f55aa6",
-      "category": "github",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "source": "GitHub",
-      "date": "2026-12-17T06:26:16+00:00",
-      "url": "https://github.com/stablyai/orca",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 189789,
-      "created_at": "2026-03-17T03:28:57+00:00",
-      "date_type": "代码最近推送时间"
     },
     {
       "id": "995fb32450b59999",
