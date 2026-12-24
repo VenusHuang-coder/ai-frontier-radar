@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-23T06:26:59.567959+00:00",
-  "count": 31,
+  "generated_at": "2026-12-24T06:37:02.110320+00:00",
+  "count": 29,
   "items": [
+    {
+      "id": "f171661d7227984e",
+      "category": "github",
+      "title": "KettuAI/Kettu",
+      "summary": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "source": "GitHub",
+      "date": "2026-12-24T06:37:01+00:00",
+      "url": "https://github.com/KettuAI/Kettu",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 2012,
+      "created_at": "2026-10-20T17:30:35+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "b29ed6311b08ae69",
+      "category": "github",
+      "title": "Sma1lboy/rove",
+      "summary": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
+      "source": "GitHub",
+      "date": "2026-12-24T06:36:56+00:00",
+      "url": "https://github.com/Sma1lboy/rove",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 204,
+      "created_at": "2026-05-09T10:03:04+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "37b6c0d84dbc99f9",
       "category": "github",
@@ -33,6 +65,32 @@
       "stars": 119,
       "created_at": "2026-06-16T18:04:40+00:00",
       "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "category": "apps",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source": "OpenAI",
+      "date": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/animating-worlds",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "category": "agent",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "OpenAI",
+      "date": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
     },
     {
       "id": "485b3725f878d0a2",
@@ -350,87 +408,6 @@
       "innovation": "",
       "practice": "",
       "insight": ""
-    },
-    {
-      "id": "995fb32450b59999",
-      "category": "apps",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "请访问官方来源查看详细内容。",
-      "source": "Hugging Face",
-      "date": "2026-12-17T00:00:00+00:00",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "a9e79e8ade0e8634",
-      "category": "agent",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "source": "OpenAI",
-      "date": "2026-12-17T00:00:00+00:00",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "426d0015ac991523",
-      "category": "model",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "请访问官方来源查看详细内容。",
-      "source": "Google DeepMind",
-      "date": "2026-12-16T20:03:38+00:00",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "4cebee8e00bfdb0d",
-      "category": "model",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "请访问官方来源查看详细内容。",
-      "source": "Google DeepMind",
-      "date": "2026-12-16T16:00:35+00:00",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "b274f631b75044d1",
-      "category": "apps",
-      "title": "Hugging Face Memo Series",
-      "summary": "请访问官方来源查看详细内容。",
-      "source": "Hugging Face",
-      "date": "2026-12-16T12:20:44+00:00",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "0ed4f9cdd4a74c5a",
-      "category": "github",
-      "title": "infinitary-labs/infinitary-apps",
-      "summary": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-      "source": "GitHub",
-      "date": "2026-12-16T11:53:30+00:00",
-      "url": "https://github.com/infinitary-labs/infinitary-apps",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 1456,
-      "created_at": "2026-11-19T16:28:22+00:00",
-      "date_type": "代码最近推送时间"
     }
   ]
 }
