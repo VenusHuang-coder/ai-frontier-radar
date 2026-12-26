@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-25T06:50:32.398386+00:00",
-  "count": 22,
+  "generated_at": "2026-12-26T06:30:50.325381+00:00",
+  "count": 21,
   "items": [
+    {
+      "id": "1a0acfd7ee06f254",
+      "category": "github",
+      "title": "nuphos/nuphos",
+      "summary": "Open-source Grok Bot alternative for teams. Always-on bots that run on your Claude Code or Codex subscription, in chats your whole team can join.",
+      "source": "GitHub",
+      "date": "2026-12-26T06:30:40+00:00",
+      "url": "https://github.com/nuphos/nuphos",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 1126,
+      "created_at": "2026-10-01T18:31:39+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "9dd1adbb78c7beea",
+      "category": "github",
+      "title": "future-agi/future-agi",
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "source": "GitHub",
+      "date": "2026-12-26T06:30:36+00:00",
+      "url": "https://github.com/future-agi/future-agi",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 5921,
+      "created_at": "2026-04-23T14:11:31+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "0a8884baa5f55aa6",
       "category": "github",
@@ -272,45 +304,6 @@
       "stars": 1649,
       "created_at": "2026-12-14T16:35:31+00:00",
       "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "88f5bfc0a828ea1a",
-      "category": "agent",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "source": "OpenAI",
-      "date": "2026-12-18T11:30:00+00:00",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "88243b2551bd3a7b",
-      "category": "model",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00:00+00:00",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "59a3bc9939b05d6b",
-      "category": "model",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "source": "OpenAI",
-      "date": "2026-12-18T08:00:00+00:00",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
     }
   ]
 }
