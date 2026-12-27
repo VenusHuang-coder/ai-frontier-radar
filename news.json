@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-26T06:30:50.325381+00:00",
-  "count": 21,
+  "generated_at": "2026-12-27T06:21:59.911848+00:00",
+  "count": 20,
   "items": [
+    {
+      "id": "0a8884baa5f55aa6",
+      "category": "github",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "source": "GitHub",
+      "date": "2026-12-27T06:21:52+00:00",
+      "url": "https://github.com/stablyai/orca",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 215670,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "89b00e074d740bc8",
+      "category": "github",
+      "title": "hproxy-com/free-proxy-list",
+      "summary": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+      "source": "GitHub",
+      "date": "2026-12-27T06:21:41+00:00",
+      "url": "https://github.com/hproxy-com/free-proxy-list",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 121,
+      "created_at": "2026-06-16T18:04:40+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "1a0acfd7ee06f254",
       "category": "github",
@@ -32,22 +64,6 @@
       "insight": "",
       "stars": 5921,
       "created_at": "2026-04-23T14:11:31+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "0a8884baa5f55aa6",
-      "category": "github",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "source": "GitHub",
-      "date": "2026-12-25T06:50:31+00:00",
-      "url": "https://github.com/stablyai/orca",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 211770,
-      "created_at": "2026-03-17T03:28:57+00:00",
       "date_type": "代码最近推送时间"
     },
     {
@@ -96,22 +112,6 @@
       "insight": "",
       "stars": 43,
       "created_at": "2026-09-17T23:15:49+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "89b00e074d740bc8",
-      "category": "github",
-      "title": "hproxy-com/free-proxy-list",
-      "summary": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
-      "source": "GitHub",
-      "date": "2026-12-23T06:26:13+00:00",
-      "url": "https://github.com/hproxy-com/free-proxy-list",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 119,
-      "created_at": "2026-06-16T18:04:40+00:00",
       "date_type": "代码最近推送时间"
     },
     {
@@ -288,22 +288,6 @@
       "innovation": "",
       "practice": "",
       "insight": ""
-    },
-    {
-      "id": "d743533157786d00",
-      "category": "github",
-      "title": "nexu-io/opentv",
-      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "source": "GitHub",
-      "date": "2026-12-20T05:31:41+00:00",
-      "url": "https://github.com/nexu-io/opentv",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 1649,
-      "created_at": "2026-12-14T16:35:31+00:00",
-      "date_type": "代码最近推送时间"
     }
   ]
 }
