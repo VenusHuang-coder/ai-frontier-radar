@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-29T07:35:56.578271+00:00",
-  "count": 16,
+  "generated_at": "2026-12-30T07:04:15.995771+00:00",
+  "count": 11,
   "items": [
+    {
+      "id": "5954031e41644852",
+      "category": "github",
+      "title": "happier-dev/happier",
+      "summary": "Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
+      "source": "GitHub",
+      "date": "2026-12-30T07:04:16+00:00",
+      "url": "https://github.com/happier-dev/happier",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 2948,
+      "created_at": "2025-12-16T08:44:25+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "0a8884baa5f55aa6",
+      "category": "github",
+      "title": "stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "source": "GitHub",
+      "date": "2026-12-30T07:04:10+00:00",
+      "url": "https://github.com/stablyai/orca",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 224042,
+      "created_at": "2026-03-17T03:28:57+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "1300b45717fc75c7",
       "category": "github",
@@ -80,22 +112,6 @@
       "insight": ""
     },
     {
-      "id": "0a8884baa5f55aa6",
-      "category": "github",
-      "title": "stablyai/orca",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "source": "GitHub",
-      "date": "2026-12-27T06:21:52+00:00",
-      "url": "https://github.com/stablyai/orca",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 215670,
-      "created_at": "2026-03-17T03:28:57+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
       "id": "1a0acfd7ee06f254",
       "category": "github",
       "title": "nuphos/nuphos",
@@ -158,87 +174,6 @@
       "stars": 2012,
       "created_at": "2026-10-20T17:30:35+00:00",
       "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "37b6c0d84dbc99f9",
-      "category": "github",
-      "title": "kccarlos/herdr-sheepdog",
-      "summary": "Manage your Herdr agents by voice — hands-free, from anywhere. A voice-first agent harness for Claude Code, Codex and other coding agents, with an iPhone app.",
-      "source": "GitHub",
-      "date": "2026-12-23T06:26:24+00:00",
-      "url": "https://github.com/kccarlos/herdr-sheepdog",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 43,
-      "created_at": "2026-09-17T23:15:49+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "7c825765ca7384c2",
-      "category": "apps",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "source": "OpenAI",
-      "date": "2026-12-23T00:00:00+00:00",
-      "url": "https://openai.com/index/animating-worlds",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "4fab33da78714cc2",
-      "category": "agent",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "source": "OpenAI",
-      "date": "2026-12-23T00:00:00+00:00",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "485b3725f878d0a2",
-      "category": "model",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "source": "OpenAI",
-      "date": "2026-12-22T19:00:00+00:00",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "405742c61e44c0a9",
-      "category": "agent",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "source": "Google DeepMind",
-      "date": "2026-12-22T14:02:46+00:00",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
-    },
-    {
-      "id": "bcb138e2775990be",
-      "category": "apps",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "source": "OpenAI",
-      "date": "2026-12-22T12:00:00+00:00",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
     }
   ]
 }
