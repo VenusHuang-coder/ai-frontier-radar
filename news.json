@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-30T07:04:15.995771+00:00",
+  "generated_at": "2026-12-31T07:08:00.852970+00:00",
   "count": 11,
   "items": [
+    {
+      "id": "ec2b8bd43eefd65f",
+      "category": "github",
+      "title": "NousResearch/hermes-agent",
+      "summary": "The agent that grows with you",
+      "source": "GitHub",
+      "date": "2026-12-31T07:07:56+00:00",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 278394,
+      "created_at": "2025-07-22T22:22:28+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "b2ebf4e8fef48981",
+      "category": "github",
+      "title": "modulestf/modulestf",
+      "summary": "Agent skills for Claude Code and Codex that review, change and create reusable Terraform modules by the rules of terraform-aws-modules.",
+      "source": "GitHub",
+      "date": "2026-12-31T07:07:51+00:00",
+      "url": "https://github.com/modulestf/modulestf",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 395,
+      "created_at": "2017-11-25T17:07:05+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "5954031e41644852",
       "category": "github",
@@ -83,22 +115,6 @@
       "date_type": "代码最近推送时间"
     },
     {
-      "id": "ec2b8bd43eefd65f",
-      "category": "github",
-      "title": "NousResearch/hermes-agent",
-      "summary": "The agent that grows with you",
-      "source": "GitHub",
-      "date": "2026-12-28T07:16:03+00:00",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 276756,
-      "created_at": "2025-07-22T22:22:28+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
       "id": "626a9cf1fa76876d",
       "category": "model",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -157,22 +173,6 @@
       "insight": "",
       "stars": 204,
       "created_at": "2026-05-09T10:03:04+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "f171661d7227984e",
-      "category": "github",
-      "title": "KettuAI/Kettu",
-      "summary": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-      "source": "GitHub",
-      "date": "2026-12-24T06:37:01+00:00",
-      "url": "https://github.com/KettuAI/Kettu",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 2012,
-      "created_at": "2026-10-20T17:30:35+00:00",
       "date_type": "代码最近推送时间"
     }
   ]
