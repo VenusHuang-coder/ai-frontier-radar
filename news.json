@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T07:08:00.852970+00:00",
-  "count": 11,
+  "generated_at": "2027-01-01T07:30:18.865019+00:00",
+  "count": 12,
   "items": [
     {
       "id": "ec2b8bd43eefd65f",
@@ -8,14 +8,30 @@
       "title": "NousResearch/hermes-agent",
       "summary": "The agent that grows with you",
       "source": "GitHub",
-      "date": "2026-12-31T07:07:56+00:00",
+      "date": "2027-01-01T07:30:12+00:00",
       "url": "https://github.com/NousResearch/hermes-agent",
       "change": "",
       "innovation": "",
       "practice": "",
       "insight": "",
-      "stars": 278394,
+      "stars": 278627,
       "created_at": "2025-07-22T22:22:28+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "05818251883f9848",
+      "category": "github",
+      "title": "mahseema/awesome-ai-tools",
+      "summary": "A curated list of Artificial Intelligence Top Tools",
+      "source": "GitHub",
+      "date": "2027-01-01T07:29:55+00:00",
+      "url": "https://github.com/mahseema/awesome-ai-tools",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 6786,
+      "created_at": "2023-08-25T21:51:55+00:00",
       "date_type": "代码最近推送时间"
     },
     {
@@ -65,6 +81,19 @@
       "stars": 224042,
       "created_at": "2026-03-17T03:28:57+00:00",
       "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "bd9980bea6647d2d",
+      "category": "agent",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "请访问官方来源查看详细内容。",
+      "source": "Hugging Face",
+      "date": "2026-12-30T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
     },
     {
       "id": "1300b45717fc75c7",
@@ -157,22 +186,6 @@
       "insight": "",
       "stars": 5921,
       "created_at": "2026-04-23T14:11:31+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "b29ed6311b08ae69",
-      "category": "github",
-      "title": "Sma1lboy/rove",
-      "summary": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
-      "source": "GitHub",
-      "date": "2026-12-25T06:50:26+00:00",
-      "url": "https://github.com/Sma1lboy/rove",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 204,
-      "created_at": "2026-05-09T10:03:04+00:00",
       "date_type": "代码最近推送时间"
     }
   ]
