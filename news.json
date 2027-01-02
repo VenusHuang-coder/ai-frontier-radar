@@ -1,7 +1,39 @@
 {
-  "generated_at": "2027-01-01T07:30:18.865019+00:00",
+  "generated_at": "2027-01-02T06:57:43.822817+00:00",
   "count": 12,
   "items": [
+    {
+      "id": "26dbd1c64f7727fd",
+      "category": "github",
+      "title": "sunmodza/picgrep",
+      "summary": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "source": "GitHub",
+      "date": "2027-01-02T06:57:16+00:00",
+      "url": "https://github.com/sunmodza/picgrep",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 446,
+      "created_at": "2026-12-29T18:36:56+00:00",
+      "date_type": "代码最近推送时间"
+    },
+    {
+      "id": "d1b9d0ea225a7fe3",
+      "category": "github",
+      "title": "M87shaonv/WorkBabby",
+      "summary": "WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkBaddy 与 CodeBaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkBuddy Code 四个产品：多账号独立备份与点切即用、多设备迁移账号、会话同步与共享会话池、会话连接图、静默签到与各类自动化、主题外观、积分汇总、存储管理与双源更新，另含官方 CLI 插件。面板由本机守护进程经回环地址提供，不向官方客户端注入脚本，不修改官方安装包；账号、会话与配置全部留在本机，支持 Windows、macOS 与 Linux",
+      "source": "GitHub",
+      "date": "2027-01-02T06:57:13+00:00",
+      "url": "https://github.com/M87shaonv/WorkBabby",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": "",
+      "stars": 407,
+      "created_at": "2026-12-04T03:43:56+00:00",
+      "date_type": "代码最近推送时间"
+    },
     {
       "id": "ec2b8bd43eefd65f",
       "category": "github",
@@ -51,6 +83,19 @@
       "date_type": "代码最近推送时间"
     },
     {
+      "id": "bd9980bea6647d2d",
+      "category": "agent",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "请访问官方来源查看详细内容。",
+      "source": "Hugging Face",
+      "date": "2026-12-31T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "change": "",
+      "innovation": "",
+      "practice": "",
+      "insight": ""
+    },
+    {
       "id": "5954031e41644852",
       "category": "github",
       "title": "happier-dev/happier",
@@ -81,19 +126,6 @@
       "stars": 224042,
       "created_at": "2026-03-17T03:28:57+00:00",
       "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "bd9980bea6647d2d",
-      "category": "agent",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "请访问官方来源查看详细内容。",
-      "source": "Hugging Face",
-      "date": "2026-12-30T00:00:00+00:00",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": ""
     },
     {
       "id": "1300b45717fc75c7",
@@ -155,38 +187,6 @@
       "innovation": "",
       "practice": "",
       "insight": ""
-    },
-    {
-      "id": "1a0acfd7ee06f254",
-      "category": "github",
-      "title": "nuphos/nuphos",
-      "summary": "Open-source Grok Bot alternative for teams. Always-on bots that run on your Claude Code or Codex subscription, in chats your whole team can join.",
-      "source": "GitHub",
-      "date": "2026-12-26T06:30:40+00:00",
-      "url": "https://github.com/nuphos/nuphos",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 1126,
-      "created_at": "2026-10-01T18:31:39+00:00",
-      "date_type": "代码最近推送时间"
-    },
-    {
-      "id": "9dd1adbb78c7beea",
-      "category": "github",
-      "title": "future-agi/future-agi",
-      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "source": "GitHub",
-      "date": "2026-12-26T06:30:36+00:00",
-      "url": "https://github.com/future-agi/future-agi",
-      "change": "",
-      "innovation": "",
-      "practice": "",
-      "insight": "",
-      "stars": 5921,
-      "created_at": "2026-04-23T14:11:31+00:00",
-      "date_type": "代码最近推送时间"
     }
   ]
 }
